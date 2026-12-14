@@ -84,6 +84,37 @@
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondChatTranslated-v1.2.0/AlmondChatTranslated-1.2.0.zip"
   },
   {
+    "Author": "AlmondCookie / FFXIV-CombatReborn",
+    "Name": "AlmondZodiac",
+    "InternalName": "AlmondZodiac",
+    "AssemblyVersion": "0.0.3.0",
+    "Changelog": "0.0.3-Alpha：首个公开 Alpha 测试版，支持全 10 职业 0–7 阶段及水壶全自动古武、13 国语言与跨服查价/盘点。\n\n0.0.3-Alpha: First public Alpha preview — full-auto ARR Zodiac Relic automation across all 10 jobs (Stages 0–7 + Kettle) with 13 languages.",
+    "Punchline": "全自动古武 · Full-Auto ARR Zodiac Relic (/azodiac)",
+    "Description": "全自动古武（0 初始 → 天极 → 魂晶 → 文书 → 星光嵌石 → 镇魂刷光 → 黄道 → 本我十二圣魂，含水壶），支持国际服 / 国服 / 韩服 / 繁中服及 13 国语言，输入 /azodiac 打开。\n\n特别致谢：感谢上游项目 ZodiacBuddy / ZodiacBuddyReborn（FFXIV-CombatReborn / daemitus / MidoriKami / foophoof）与 Relicable（OmegaJackie）的启发；特别感谢 DACT 作者 JackyWilliam 在界面逻辑、设计与开发上的帮助。\n\n---\n\nFull-auto ARR Zodiac Relic suite (Stages 0–7 + Kettle) for Global / CN / KR / TC clients across 13 languages. Type /azodiac to open.\n\nSpecial Thanks: ZodiacBuddy / ZodiacBuddyReborn (FFXIV-CombatReborn, daemitus, MidoriKami, foophoof), Relicable (OmegaJackie), and DACT author JackyWilliam for UI logic, design, and help.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/hyirax/AlmondPlugins",
+    "Tags": [
+      "relic",
+      "zodiac",
+      "arr",
+      "automatic",
+      "almondcookie",
+      "almondzodiac",
+      "zh-cn",
+      "chinese"
+    ],
+    "CategoryTags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondZodiac.png",
+    "LastUpdate": 1797225879,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZodiac-v0.0.3-Alpha/AlmondZodiac-0.0.3-Alpha.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZodiac-v0.0.3-Alpha/AlmondZodiac-0.0.3-Alpha.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZodiac-v0.0.3-Alpha/AlmondZodiac-0.0.3-Alpha.zip",
+    "AcceptsFeedback": true
+  },
+  {
     "Author": "FFXIV-CombatReborn / AlmondCookie (CN)",
     "Name": "BossMod Reborn (CN)",
     "InternalName": "BossModReborn",
