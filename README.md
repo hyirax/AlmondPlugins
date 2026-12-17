@@ -98,7 +98,7 @@ A free fork of NewFolder3 with largely the same features. Full respect and credi
 
 | 版本 / Version | 命令 / Command | 下载 / Download |
 | --- | --- | --- |
-| 1.1.4 | `/newfolder4` | [NewFolder4 1.1.4](https://github.com/hyirax/AlmondPlugins/releases/tag/NewFolder4-v1.1.4) |
+| 1.1.5 | `/newfolder4` | [NewFolder4 1.1.5](https://github.com/hyirax/AlmondPlugins/releases/tag/NewFolder4-v1.1.5) |
 
 ## 发布说明 / Distribution
 

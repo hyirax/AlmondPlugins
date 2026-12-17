@@ -199,8 +199,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.4.0",
-    "Changelog": "1.1.4：修复【存档磁带库】空库说明文字重叠串行与左溢出问题，并为全插件 RowStatic 增加宽度上限与防重叠自动截断/悬停提示保护；全面加固 RSR（RotationSolverReborn）单体/AoE 切换：发送 IPC 后实时校验 RotationSolver.json 是否落地生效，未落地自动补发 /rotation Settings AoEType 兜底，彻底杜绝静默失效；新增【Boss 房自动切换 AoE 挡位】：小怪层保持单体输出不乱拉怪，进入整十 Boss 层（含 180/190/99）自动切至全部 AoE / 顺劈挡位全额打爆发与清小怪，出 Boss 房自动切回单体挡位，运行中也可随时热改生效。\n\n1.1.4: Fixed overlapping/overflowing text in the Save Deck empty-state guide and added global width clamping + hover tooltips to NfUi.RowStatic; hardened RotationSolverReborn (RSR) single-target / AoE switching with live RotationSolver.json verification and automatic /rotation Settings AoEType fallback to eliminate silent IPC misses; added automatic Boss-Floor AoE Switching (keeps single-target on normal mob floors, automatically switches to Full/Cleave AoE on boss floors including 180/190/99, and switches back afterward; live-editable during runs).",
+    "AssemblyVersion": "1.1.5.0",
+    "Changelog": "1.1.5：修复点击开始时【副本外自动吃食物】与【自动传送】首帧竞态撞车导致“无法发动传送，其他传送正在进行”与传送读条被打断卡死的问题；传送前自动清理残留的入口/存档窗口并检测读条状态（Casting/Casting87/BetweenAreas），若传送被打断 3.5 秒内自动干净重试而不再干等 45 秒。\n\n1.1.5: Fixed the frame-1 race between pre-entry AutoFood and entrance auto-teleport that interrupted teleport casts and triggered 'another teleport is in progress'; now strictly defers outside-duty food until arrival at the entrance NPC, closes lingering entrance windows before invoking Telepo, checks Casting/Casting87/BetweenAreas flags, and automatically retries within 3.5s if a teleport cast is interrupted.",
     "Punchline": "NewFolder3 分支开发版（免费） · Free Fork of NewFolder3",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -227,9 +227,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 30,
-    "LastUpdate": 1797516886,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.4/NewFolder4-1.1.4.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.4/NewFolder4-1.1.4.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.4/NewFolder4-1.1.4.zip"
+    "LastUpdate": 1797518028,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.5/NewFolder4-1.1.5.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.5/NewFolder4-1.1.5.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.5/NewFolder4-1.1.5.zip"
   }
 ]
