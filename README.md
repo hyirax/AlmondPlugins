@@ -62,7 +62,7 @@ Full-auto ARR Zodiac Relic suite (Stages 0–7 + Kettle) for Global / CN / KR / 
 
 | 版本 / Version | 命令 / Command | 下载 / Download |
 | --- | --- | --- |
-| 0.0.6-Alpha | `/azodiac` | [AlmondZodiac 0.0.6-Alpha](https://github.com/hyirax/AlmondPlugins/releases/tag/AlmondZodiac-v0.0.6-Alpha) |
+| 0.0.7-Alpha | `/azodiac` | [AlmondZodiac 0.0.7-Alpha](https://github.com/hyirax/AlmondPlugins/releases/tag/AlmondZodiac-v0.0.7-Alpha) |
 
 [说明文档](plugins/AlmondZodiac/README.md) · [AGPL-3.0 LICENSE](plugins/AlmondZodiac/LICENSE) · [第三方声明](plugins/AlmondZodiac/THIRD-PARTY-NOTICES.txt)
 
