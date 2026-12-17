@@ -199,8 +199,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.0.0.0",
-    "Changelog": "1.0.0：首个分支发布版（基于 NewFolder3，完全免费使用）。\n\n1.0.0: Initial free fork release based on NewFolder3.",
+    "AssemblyVersion": "1.1.0.0",
+    "Changelog": "1.1.0：同步上游正统优雷卡正式机制与 PreEcho 导航引擎（新增优宫 21–30 宝藏、小怪/50/60/80/99 层 Boss 机制与环境读条避让、危险机制优先于宝箱/宝藏路径）；整合 Angelways/NewFolderThree 改良（四深宫独立移速调节/最大加速度并同步躲避速度估算、妖宫 71–99 防击退与强制移动可选开关、入口 NPC 转向确认、优宫 60 层米诺陶顺劈时序修复）；修复朝圣交错路摸箱子来回抽搐问题；自动检测外部 Palantir 插件并自动切换（不重复绘制）；血量/时间/移速/偏移滑条支持直接手动输入数值。\n\n1.1.0: Synced upstream Eureka Orthos formal mechanics & PreEcho navigation (EO 21-30 Hoard, mob & F50/60/80/99 boss fixes, hazard-preempts-chest routing); ported Angelways/NewFolderThree enhancements (per-dungeon Deep Dungeon movement speed & max acceleration with navigation speed sync, optional PT 71-99 knockback prevention & force move, confirmed entrance NPC facing, EO F60 Minotaur swipe timing fix); fixed Pilgrim's Traverse chest interaction back-and-forth twitching; auto-detect external Palantir plugin and hand off automatically; added manual numeric input alongside threshold/speed/offset sliders.",
     "Punchline": "NewFolder3 分支开发版（免费） · Free Fork of NewFolder3",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -227,9 +227,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797497229,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.0.0/NewFolder4-1.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.0.0/NewFolder4-1.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.0.0/NewFolder4-1.0.0.zip"
+    "LastUpdate": 1797501523,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.0/NewFolder4-1.1.0.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.0/NewFolder4-1.1.0.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.0/NewFolder4-1.1.0.zip"
   }
 ]
