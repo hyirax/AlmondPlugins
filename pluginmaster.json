@@ -199,8 +199,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.1.0",
-    "Changelog": "1.1.1：支持任意地点一键开始——自动传送目标深宫以太之光、骑乘寻路至入口 NPC 脸前（正统优雷卡支持摩杜纳两段中转传送与 <1m 贴脸）、下坐骑并自动进本；修复像素字体下 0/∞ 显示异常（改为清晰 0/INF）；全面美化 3D 地面叠加与碰撞体（去除默认 Box 0x6400 调试黑框刷屏，改为柔和蒸汽波全息半透明棱柱、呼吸双光晕地面圈、流光路径丝带与毛玻璃世界标签，并支持远距淡出）。\n\n1.1.1: Added start-from-anywhere auto-travel (teleports to the target Deep Dungeon aetheryte, mounts & navigates right to the entrance NPC including Mor Dhona two-stage relay for Eureka Orthos, dismounts, and enters automatically); fixed broken 0/∞ glyph in pixel fonts (now renders crisp 0/INF); redesigned all 3D ground overlays & BGCollision boxes into Vaporwave holographic translucent prisms, breathing double-halo rings, flowing path ribbons, and frosted glass world pills with distance fade (Box 0x6400 hex text hidden by default).",
+    "AssemblyVersion": "1.1.2.0",
+    "Changelog": "1.1.2：彻底根治寻路拐角卡死发呆（修复 NavigationFollower 站在中间拐点 <0.01m 时的零位移死锁）；优化宝箱视线遮挡（1308）微步抽搐（单次拉宽避让半径至 0.65m 一步绕开障碍）；全面解除暂停/停止后的界面灰锁，支持随时调整全部设置与直接切换挖宝/其他模式，新增【继续断点】与【清除断点】按钮；全面开放四大深宫（死宫/天宫/正统/朝圣）与全模式的副本内一键【接管当前副本】，手动暂停或停止后可随时继续打；清理自动攻略主面板标题简介中的版本号/API 后缀。\n\n1.1.2: Fixed 29s navigation corner-vertex freeze deadlock (NavigationFollower stalling when already within arrival precision of an intermediate join vertex); eliminated chest line-of-sight micro-twitching (expanded sight-blocked rejection radius to 0.65m for a single clean sidestep); unlocked all UI settings while paused/stopped so you can edit options or switch straight to Hoard/other modes (added dedicated Resume Checkpoint & Clear Checkpoint buttons); enabled instant in-duty Take Over across all 4 Deep Dungeons (PotD/HoH/EO/PT) and all modes after manual pause or stop; removed the version/API suffix from the FSD hero description.",
     "Punchline": "NewFolder3 分支开发版（免费） · Free Fork of NewFolder3",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -227,9 +227,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 14,
-    "LastUpdate": 1797502481,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.1/NewFolder4-1.1.1.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.1/NewFolder4-1.1.1.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.1/NewFolder4-1.1.1.zip"
+    "LastUpdate": 1797503863,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.2/NewFolder4-1.1.2.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.2/NewFolder4-1.1.2.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.2/NewFolder4-1.1.2.zip"
   }
 ]
