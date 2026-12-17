@@ -113,7 +113,7 @@
     "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZodiac-v0.0.7-Alpha/AlmondZodiac-0.0.7-Alpha.zip",
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZodiac-v0.0.7-Alpha/AlmondZodiac-0.0.7-Alpha.zip",
     "AcceptsFeedback": true,
-    "DownloadCount": 56
+    "DownloadCount": 58
   },
   {
     "Author": "FFXIV-CombatReborn / AlmondCookie (CN)",
@@ -226,7 +226,7 @@
     "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadCount": 18,
+    "DownloadCount": 29,
     "LastUpdate": 1797516005,
     "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.3/NewFolder4-1.1.3.zip",
     "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.3/NewFolder4-1.1.3.zip",
