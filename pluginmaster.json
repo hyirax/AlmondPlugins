@@ -199,8 +199,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.2.0",
-    "Changelog": "1.1.2：彻底根治寻路拐角卡死发呆（修复 NavigationFollower 站在中间拐点 <0.01m 时的零位移死锁）；优化宝箱视线遮挡（1308）微步抽搐（单次拉宽避让半径至 0.65m 一步绕开障碍）；全面解除暂停/停止后的界面灰锁，支持随时调整全部设置与直接切换挖宝/其他模式，新增【继续断点】与【清除断点】按钮；全面开放四大深宫（死宫/天宫/正统/朝圣）与全模式的副本内一键【接管当前副本】，手动暂停或停止后可随时继续打；清理自动攻略主面板标题简介中的版本号/API 后缀。\n\n1.1.2: Fixed 29s navigation corner-vertex freeze deadlock (NavigationFollower stalling when already within arrival precision of an intermediate join vertex); eliminated chest line-of-sight micro-twitching (expanded sight-blocked rejection radius to 0.65m for a single clean sidestep); unlocked all UI settings while paused/stopped so you can edit options or switch straight to Hoard/other modes (added dedicated Resume Checkpoint & Clear Checkpoint buttons); enabled instant in-duty Take Over across all 4 Deep Dungeons (PotD/HoH/EO/PT) and all modes after manual pause or stop; removed the version/API suffix from the FSD hero description.",
+    "AssemblyVersion": "1.1.3.0",
+    "Changelog": "1.1.3：修复任意地点传送到入口后不点击 NPC 的两处根因（移除未注册 ExecuteCommandManager 的 OmenTools 下坐骑调用，改为游戏原生 GeneralAction 23 下马，并修正 0.1m 坐标死卡与近距补步逻辑）；全新上线左侧独立页面【存档磁带库】（复古 Mac OS 9 × 蒸汽波 3.5 寸软盘卡片）：支持四大深宫 × 双槽位多断点独立保存（自动迁移旧断点、互不覆盖）、自动/一键扫描收录游戏内手动打的已有存档，支持任意地点一键【传送并续打】且全程保护不删档；强化跨语言/汉化补丁免疫：深宫编号、槽位号、层数与可入场状态全部以纯数字 ID 与原生状态为最高依据，切换语种或汉化包不再导致存档识别或续打失效。\n\n1.1.3: Fixed auto-travel failing to click the entrance NPC after teleporting (replaced OmenTools MountCommand.Dismount with native GeneralAction 23 to avoid uninitialized ExecuteCommandManager crashes, and fixed the 0.1m arrival stall with direct-walk handoff); added the dedicated Save Deck sidebar page with custom Mac OS 9 × Vaporwave 3.5\" floppy disk cards supporting multi-dungeon/multi-slot checkpoints (auto-migrating legacy checkpoints without overwriting across dungeons), live & one-click capture of existing manual in-game saves, and start-from-anywhere Teleport & Resume with strict save protection; hardened save recognition to prioritize numeric dungeon/slot/floor IDs and native disabled flags so switching client languages or text-overlay patches never breaks save matching.",
     "Punchline": "NewFolder3 分支开发版（免费） · Free Fork of NewFolder3",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -227,9 +227,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 18,
-    "LastUpdate": 1797503863,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.2/NewFolder4-1.1.2.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.2/NewFolder4-1.1.2.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.2/NewFolder4-1.1.2.zip"
+    "LastUpdate": 1797516005,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.3/NewFolder4-1.1.3.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.3/NewFolder4-1.1.3.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.3/NewFolder4-1.1.3.zip"
   }
 ]
