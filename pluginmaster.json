@@ -25,7 +25,7 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondHousing.png",
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondHousing.png?v=1.1.7",
     "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.7/AlmondHousing-1.1.7.zip",
     "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.7/AlmondHousing-1.1.7.zip",
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.7/AlmondHousing-1.1.7.zip"
