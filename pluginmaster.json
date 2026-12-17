@@ -84,7 +84,7 @@
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondChatTranslated-v1.2.0/AlmondChatTranslated-1.2.0.zip"
   },
   {
-    "Author": "AlmondCookie / FFXIV-CombatReborn",
+    "Author": "AlmondCookie",
     "Name": "AlmondZodiac",
     "InternalName": "AlmondZodiac",
     "AssemblyVersion": "0.0.7.0",
@@ -112,7 +112,8 @@
     "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZodiac-v0.0.7-Alpha/AlmondZodiac-0.0.7-Alpha.zip",
     "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZodiac-v0.0.7-Alpha/AlmondZodiac-0.0.7-Alpha.zip",
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZodiac-v0.0.7-Alpha/AlmondZodiac-0.0.7-Alpha.zip",
-    "AcceptsFeedback": true
+    "AcceptsFeedback": true,
+    "DownloadCount": 52
   },
   {
     "Author": "FFXIV-CombatReborn / AlmondCookie (CN)",
