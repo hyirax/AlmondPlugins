@@ -199,8 +199,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.3.0",
-    "Changelog": "1.1.3：修复任意地点传送到入口后不点击 NPC 的两处根因（移除未注册 ExecuteCommandManager 的 OmenTools 下坐骑调用，改为游戏原生 GeneralAction 23 下马，并修正 0.1m 坐标死卡与近距补步逻辑）；全新上线左侧独立页面【存档磁带库】（复古 Mac OS 9 × 蒸汽波 3.5 寸软盘卡片）：支持四大深宫 × 双槽位多断点独立保存（自动迁移旧断点、互不覆盖）、自动/一键扫描收录游戏内手动打的已有存档，支持任意地点一键【传送并续打】且全程保护不删档；强化跨语言/汉化补丁免疫：深宫编号、槽位号、层数与可入场状态全部以纯数字 ID 与原生状态为最高依据，切换语种或汉化包不再导致存档识别或续打失效。\n\n1.1.3: Fixed auto-travel failing to click the entrance NPC after teleporting (replaced OmenTools MountCommand.Dismount with native GeneralAction 23 to avoid uninitialized ExecuteCommandManager crashes, and fixed the 0.1m arrival stall with direct-walk handoff); added the dedicated Save Deck sidebar page with custom Mac OS 9 × Vaporwave 3.5\" floppy disk cards supporting multi-dungeon/multi-slot checkpoints (auto-migrating legacy checkpoints without overwriting across dungeons), live & one-click capture of existing manual in-game saves, and start-from-anywhere Teleport & Resume with strict save protection; hardened save recognition to prioritize numeric dungeon/slot/floor IDs and native disabled flags so switching client languages or text-overlay patches never breaks save matching.",
+    "AssemblyVersion": "1.1.4.0",
+    "Changelog": "1.1.4：修复【存档磁带库】空库说明文字重叠串行与左溢出问题，并为全插件 RowStatic 增加宽度上限与防重叠自动截断/悬停提示保护；全面加固 RSR（RotationSolverReborn）单体/AoE 切换：发送 IPC 后实时校验 RotationSolver.json 是否落地生效，未落地自动补发 /rotation Settings AoEType 兜底，彻底杜绝静默失效；新增【Boss 房自动切换 AoE 挡位】：小怪层保持单体输出不乱拉怪，进入整十 Boss 层（含 180/190/99）自动切至全部 AoE / 顺劈挡位全额打爆发与清小怪，出 Boss 房自动切回单体挡位，运行中也可随时热改生效。\n\n1.1.4: Fixed overlapping/overflowing text in the Save Deck empty-state guide and added global width clamping + hover tooltips to NfUi.RowStatic; hardened RotationSolverReborn (RSR) single-target / AoE switching with live RotationSolver.json verification and automatic /rotation Settings AoEType fallback to eliminate silent IPC misses; added automatic Boss-Floor AoE Switching (keeps single-target on normal mob floors, automatically switches to Full/Cleave AoE on boss floors including 180/190/99, and switches back afterward; live-editable during runs).",
     "Punchline": "NewFolder3 分支开发版（免费） · Free Fork of NewFolder3",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -227,9 +227,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 29,
-    "LastUpdate": 1797516005,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.3/NewFolder4-1.1.3.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.3/NewFolder4-1.1.3.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.3/NewFolder4-1.1.3.zip"
+    "LastUpdate": 1797516886,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.4/NewFolder4-1.1.4.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.4/NewFolder4-1.1.4.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.4/NewFolder4-1.1.4.zip"
   }
 ]
