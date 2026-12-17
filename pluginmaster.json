@@ -194,5 +194,42 @@
     "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.22-cn/RotationSolver-7.5.8.22-cn.zip",
     "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.22-cn/RotationSolver-7.5.8.22-cn.zip",
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.22-cn/RotationSolver-7.5.8.22-cn.zip"
+  },
+  {
+    "Author": "AlmondCookie",
+    "Name": "NewFolder4",
+    "InternalName": "NewFolder4",
+    "AssemblyVersion": "1.0.0.0",
+    "Changelog": "1.0.0：首个分支发布版（基于 NewFolder3，完全免费使用）。\n\n1.0.0: Initial free fork release based on NewFolder3.",
+    "Punchline": "NewFolder3 分支开发版（免费） · Free Fork of NewFolder3",
+    "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/hyirax/AlmondPlugins",
+    "Tags": [
+      "deep dungeon",
+      "palace of the dead",
+      "heaven on high",
+      "eureka orthos",
+      "pilgrims traverse",
+      "palantir",
+      "automation",
+      "almondcookie"
+    ],
+    "CategoryTags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "AcceptsFeedback": false,
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1797497229,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.0.0/NewFolder4-1.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.0.0/NewFolder4-1.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.0.0/NewFolder4-1.0.0.zip"
   }
 ]
