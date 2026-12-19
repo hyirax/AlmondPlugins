@@ -90,16 +90,6 @@ Personal Simplified Chinese (`zh-CN`) localization build based on upstream `FFXI
 
 [说明文档](plugins/RotationSolver/README.md) · [GPL-3.0 COPYING](plugins/RotationSolver/COPYING) · [LGPL-3.0 COPYING.LESSER](plugins/RotationSolver/COPYING.LESSER)
 
-### NewFolder4
-
-基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。
-
-A free fork of NewFolder3 with largely the same features. Full respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).
-
-| 版本 / Version | 命令 / Command | 下载 / Download |
-| --- | --- | --- |
-| 1.1.5 | `/newfolder4` | [NewFolder4 1.1.5](https://github.com/hyirax/AlmondPlugins/releases/tag/NewFolder4-v1.1.5) |
-
 ## 发布说明 / Distribution
 
 本仓库只公开插件目录、说明、图标与编译后的发布包，不包含插件源码。插件本体免费，禁止转售或设置付费下载。

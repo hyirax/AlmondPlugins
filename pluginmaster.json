@@ -194,42 +194,5 @@
     "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.25-cn/RotationSolver-7.5.8.25-cn.zip",
     "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.25-cn/RotationSolver-7.5.8.25-cn.zip",
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.25-cn/RotationSolver-7.5.8.25-cn.zip"
-  },
-  {
-    "Author": "AlmondCookie",
-    "Name": "NewFolder4",
-    "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.5.0",
-    "Changelog": "1.1.5：修复点击开始时【副本外自动吃食物】与【自动传送】首帧竞态撞车导致“无法发动传送，其他传送正在进行”与传送读条被打断卡死的问题；传送前自动清理残留的入口/存档窗口并检测读条状态（Casting/Casting87/BetweenAreas），若传送被打断 3.5 秒内自动干净重试而不再干等 45 秒。\n\n1.1.5: Fixed the frame-1 race between pre-entry AutoFood and entrance auto-teleport that interrupted teleport casts and triggered 'another teleport is in progress'; now strictly defers outside-duty food until arrival at the entrance NPC, closes lingering entrance windows before invoking Telepo, checks Casting/Casting87/BetweenAreas flags, and automatically retries within 3.5s if a teleport cast is interrupted.",
-    "Punchline": "NewFolder3 分支开发版（免费） · Free Fork of NewFolder3",
-    "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/hyirax/AlmondPlugins",
-    "Tags": [
-      "deep dungeon",
-      "palace of the dead",
-      "heaven on high",
-      "eureka orthos",
-      "pilgrims traverse",
-      "palantir",
-      "automation",
-      "almondcookie"
-    ],
-    "CategoryTags": [
-      "Utility"
-    ],
-    "DalamudApiLevel": 15,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "AcceptsFeedback": false,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadCount": 71,
-    "LastUpdate": 1797518028,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.5/NewFolder4-1.1.5.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.5/NewFolder4-1.1.5.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.5/NewFolder4-1.1.5.zip"
   }
 ]

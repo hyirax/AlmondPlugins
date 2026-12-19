@@ -35,7 +35,7 @@ jobs:
           import urllib.request
 
           # Strictly scoped plugins to track in pluginmaster.json (add more InternalNames here later if desired).
-          TARGET_PLUGINS = {"AlmondZodiac", "NewFolder4"}
+          TARGET_PLUGINS = {"AlmondZodiac"}
 
           repo = os.environ["GITHUB_REPOSITORY"]
           token = os.environ["GITHUB_TOKEN"]
