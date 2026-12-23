@@ -119,9 +119,9 @@
     "Author": "FFXIV-CombatReborn / AlmondCookie (CN)",
     "Name": "BossMod Reborn (CN)",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.5.8.17",
-    "TestingAssemblyVersion": "7.5.8.17",
-    "Changelog": "7.5.8.17-cn：同步上游 7.5.8.17（新增内置回放上传器与回放库、独立弹出回放雷达窗口、升级 RebornMaterial 7.5.8.22 与文字对比度调节、新增防录屏 3D 世界叠加层、新增绝龙诗 P6 邪念之火 NAUR 个人分配与 6.x 希尔迪布兰德/2.0 弓箭手任务模块及多项副本修复），补全全部新增与外观页简体中文汉化并恢复外观页语言切换卡片。\n\n7.5.8.17-cn: Sync upstream 7.5.8.17 (built-in replay uploader & library, pop-out replay radar window, RebornMaterial 7.5.8.22 with text contrast, stream-safe 3D world overlays, DSR P6 Wroth NAUR assignments, Hildibrand/Archer quest modules & encounter fixes) with full zh-CN localization and Appearance page Language card restored.",
+    "AssemblyVersion": "7.5.8.36",
+    "TestingAssemblyVersion": "7.5.8.36",
+    "Changelog": "7.5.8.36-cn：同步上游 7.5.8.36（接入官方 Crowdin 多语言架构与「外观 > 语言」下拉切换、升级 RebornMaterial 7.5.8.28 与配置存储重构、新增混沌暗之云 WTFDIG 与绝亚/绝欧/绝巴哈/绝神兵/绝次元 NAUR/LPDU 攻略提示、新增 E10S/O5S/量子终焉/博兹雅/尤雷卡等模块），无缝融合官方与本地全量简体中文词典（补全全部配置/UI/战斗提示/时间轴状态与跨服 CJK 字形，兼容旧语言设置自动迁移）。\n\n7.5.8.36-cn: Sync upstream 7.5.8.36 (official Crowdin i18n architecture & Appearance > Language selector, RebornMaterial 7.5.8.28 & config storage rework, Chaotic Cloud of Darkness WTFDIG & TEA/TOP/UCOB/UWU/DMU NAUR/LPDU hints, E10S/O5S/Quantum/Bozja/Eureka modules) unified seamlessly with full zh-CN UI/config/hint/state/Lumina dictionaries and full CJK glyph injection.",
     "Punchline": "BossMod Reborn 自用简体中文汉化版 · 副本雷达与机制提示",
     "Description": "基于 FFXIV-CombatReborn/BossmodReborn 构建的自用简体中文全量汉化版本：包含插件界面、配置项、全版本副本/Boss/FATE/任务名称、职业循环与战斗机制提示汉化，并默认开启 WIP Boss 模块加载，方便在无完整时间轴的副本中直接查看技能范围与躲避提示。\n\n遵循上游 BSD-3-Clause 协议分发二进制产物（不含源码），仅限个人自用与亲友分享，插件完全免费，禁止转售或付费下载。\n\nPersonal Simplified Chinese (zh-CN) localization build of BossmodReborn with WIP boss modules enabled by default for radar mechanic hints. Binary-only distribution under BSD-3-Clause.\n\n/bmr to open settings | 输入 /bmr 打开设置",
     "ApplicableVersion": "any",
@@ -151,10 +151,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797521941,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/BossModReborn-v7.5.8.17-cn/BossModReborn-7.5.8.17-cn.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/BossModReborn-v7.5.8.17-cn/BossModReborn-7.5.8.17-cn.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/BossModReborn-v7.5.8.17-cn/BossModReborn-7.5.8.17-cn.zip"
+    "LastUpdate": 1798057400,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/BossModReborn-v7.5.8.36-cn/BossModReborn-7.5.8.36-cn.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/BossModReborn-v7.5.8.36-cn/BossModReborn-7.5.8.36-cn.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/BossModReborn-v7.5.8.36-cn/BossModReborn-7.5.8.36-cn.zip"
   },
   {
     "Author": "The Combat Reborn Team / AlmondCookie (CN)",
