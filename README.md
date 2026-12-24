@@ -54,18 +54,6 @@ A fast FFXIV real-time chat and Party Finder translator powered by DeepSeek API,
 
 [说明文档](plugins/AlmondChatTranslated/README.md) · [AGPL-3.0 LICENSE](plugins/AlmondChatTranslated/LICENSE.md) · [第三方声明](plugins/AlmondChatTranslated/THIRD-PARTY-NOTICES.txt)
 
-### AlmondZodiac · 杏仁古武
-
-全自动古武（0 初始 → 天极 → 魂晶 → 文书 → 星光嵌石 → 镇魂刷光 → 黄道 → 本我十二圣魂，含水壶），原生支持国际服 / 国服 / 韩服 / 繁中服及 13 国语言。
-
-Full-auto ARR Zodiac Relic suite (Stages 0–7 + Kettle) for Global / CN / KR / TC clients across 13 languages.
-
-| 版本 / Version | 命令 / Command | 下载 / Download |
-| --- | --- | --- |
-| 0.0.7-Alpha | `/azodiac` | [AlmondZodiac 0.0.7-Alpha](https://github.com/hyirax/AlmondPlugins/releases/tag/AlmondZodiac-v0.0.7-Alpha) |
-
-[说明文档](plugins/AlmondZodiac/README.md) · [AGPL-3.0 LICENSE](plugins/AlmondZodiac/LICENSE) · [第三方声明](plugins/AlmondZodiac/THIRD-PARTY-NOTICES.txt)
-
 ### BossMod Reborn (CN) · 自用简体中文汉化版
 
 基于官方开源项目 `FFXIV-CombatReborn/BossmodReborn` 打包的自用简体中文（`zh-CN`）汉化分支，包含完整界面、设置项、全版本副本/Boss/FATE/任务名称、职业循环与战斗机制提示汉化，并默认开启 `WIP` Boss 模块加载以便查看技能雷达提示。
