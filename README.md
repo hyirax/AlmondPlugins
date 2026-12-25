@@ -44,13 +44,13 @@ A lightweight FFXIV camera tool for zoom distance, FOV, camera height, collision
 
 ### AlmondChatTranslated · 杏仁秒译
 
-基于 DeepSeek API 的 FFXIV 极速实时聊天与招募板翻译插件，内置本地语言预检、上下文缓存与暗金三栏界面。
+复古卡西欧掌上电子词典风格的多接口极速实时聊天与招募板翻译插件，支持主备双线路竞速秒切、SSE 流式传输、免 `/tr` 中文发话翻译、自定义 FF14 术语词典、Fusion Pixel 像素字体与 14 种界面语言（含 4 种沉浸式脚本）。
 
-A fast FFXIV real-time chat and Party Finder translator powered by DeepSeek API, featuring local language pre-filtering, prompt caching, and a clean Almond UI.
+A fast multi-provider FFXIV chat and Party Finder translator styled as a 2000s Casio pocket electronic dictionary, featuring hedged auto-failover, SSE streaming, command-free outgoing translation, custom glossary, Fusion Pixel fonts, and 14 UI languages.
 
 | 版本 / Version | 命令 / Command | 下载 / Download |
 | --- | --- | --- |
-| 1.0.0 | `/act` | [AlmondChatTranslated 1.0.0](https://github.com/hyirax/AlmondPlugins/releases/tag/AlmondChatTranslated-v1.0.0) |
+| 1.3.0 | `/act` / `/tr` | [AlmondChatTranslated 1.3.0](https://github.com/hyirax/AlmondPlugins/releases/tag/AlmondChatTranslated-v1.3.0) |
 
 [说明文档](plugins/AlmondChatTranslated/README.md) · [AGPL-3.0 LICENSE](plugins/AlmondChatTranslated/LICENSE.md) · [第三方声明](plugins/AlmondChatTranslated/THIRD-PARTY-NOTICES.txt)
 

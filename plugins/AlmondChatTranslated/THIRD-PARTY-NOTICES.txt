@@ -4,3 +4,19 @@ AlmondChatTranslated is derived from ChatTranslated by kelvin124124
 GlyphFolder.FoldTable.cs includes character folding pairs derived from OpenCC
 (https://github.com/BYVoid/OpenCC), licensed under the Apache License, Version 2.0,
 with character frequency filtering based on Jun Da's Modern Chinese Character Frequency List.
+
+AlmondChatTranslated also includes the following third-party fonts:
+
+1. Fusion Pixel Font (fusion-pixel-12px-proportional)
+   Copyright (c) TakWolf (https://github.com/TakWolf/fusion-pixel-font)
+   Licensed under the SIL Open Font License, Version 1.1 (OFL-1.1).
+
+2. karaipsum's FFXIV typeface projects:
+   Eorzean-Typeface - Augmented Neo-Eorzean
+   Kugane-Moji - Augmented Far Eastern Script
+   Postulated-Proto-Alphabet - Augmented Postulated Proto-Alphabet
+   Norvrandt-Typeface - Augmented Norvrandt
+
+All four FFXIV fonts are licensed under the MIT License.
+Copyright (c) 2023-2024 Catloaf for Eorzean-Typeface and Kugane-Moji.
+Copyright (c) 2024 Catloaf for Postulated-Proto-Alphabet and Norvrandt-Typeface.
