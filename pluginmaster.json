@@ -163,5 +163,35 @@
     "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.25-cn/RotationSolver-7.5.8.25-cn.zip",
     "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.25-cn/RotationSolver-7.5.8.25-cn.zip",
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/RotationSolver-v7.5.8.25-cn/RotationSolver-7.5.8.25-cn.zip"
+  },
+  {
+    "Author": "AlmondCookie",
+    "Name": "NewFolder4",
+    "InternalName": "NewFolder4",
+    "AssemblyVersion": "1.1.6.0",
+    "Changelog": "1.1.6：正式接入 EatCookie 统一免费账号验证与防倒卖/防代练声明门控；修复正统优雷卡 F51/F53 定时拉怪等待卡死问题；优化双开启动时的底层组件错峰初始化与自动退避重试机制；适配赛博朋克 2077 与 Mac OS 9 蒸汽波四套主题。\n\n1.1.6: Integrated EatCookie unified free account authentication & anti-resell verification gate; fixed Eureka Orthos F51/F53 timed-pull wait deadlock; added staggered startup hook initialization with automatic backoff retry for dual-boxing stability; unified Cyberpunk 2077 & Mac OS 9 Vaporwave themes.",
+    "Punchline": "深层迷宫全自动攻略与辅助工具（免费） · Deep Dungeon FSD & Assistant /newfolder4",
+    "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/hyirax/AlmondPlugins",
+    "Tags": [
+      "deep dungeon",
+      "palace of the dead",
+      "heaven on high",
+      "eureka orthos",
+      "pilgrims traverse",
+      "palantir",
+      "automation",
+      "almondcookie"
+    ],
+    "CategoryTags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.6",
+    "LastUpdate": 1798186552,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.6/NewFolder4-1.1.6.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.6/NewFolder4-1.1.6.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.6/NewFolder4-1.1.6.zip"
   }
 ]
