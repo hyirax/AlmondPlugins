@@ -54,6 +54,16 @@ A fast multi-provider FFXIV chat and Party Finder translator styled as a 2000s C
 
 [说明文档](plugins/AlmondChatTranslated/README.md) · [AGPL-3.0 LICENSE](plugins/AlmondChatTranslated/LICENSE.md) · [第三方声明](plugins/AlmondChatTranslated/THIRD-PARTY-NOTICES.txt)
 
+### NewFolder4
+
+深层迷宫自动攻略与辅助工具（免费）。
+
+A free FFXIV Deep Dungeon FSD & assistant plugin.
+
+| 版本 / Version | 命令 / Command | 下载 / Download |
+| --- | --- | --- |
+| 1.1.6 | `/newfolder4` | [NewFolder4 1.1.6](https://github.com/hyirax/AlmondPlugins/releases/tag/NewFolder4-v1.1.6) |
+
 ### BossMod Reborn (CN) · 自用简体中文汉化版
 
 基于官方开源项目 `FFXIV-CombatReborn/BossmodReborn` 打包的自用简体中文（`zh-CN`）汉化分支，包含完整界面、设置项、全版本副本/Boss/FATE/任务名称、职业循环与战斗机制提示汉化，并默认开启 `WIP` Boss 模块加载以便查看技能雷达提示。
