@@ -34,8 +34,8 @@
     "Author": "AlmondCookie",
     "Name": "AlmondZoom",
     "InternalName": "AlmondZoom",
-    "AssemblyVersion": "1.1.4.0",
-    "Changelog": "1.1.4：全新重构千禧复古 CCD 数码相机取景器 UI（银白日间 / 黑曜夜间双机身主题、纯 ImDrawList 实时光学取景器 LCD 与变焦刻度尺、4 段硬件模式拨盘、胶片预设卡槽、融合像素字体与 10 国多语言），大幅优化渲染与图集占用以减少卡顿，更新全新 CCD 商店与插件图标（100% 永久免费，无需账号）。\n\n1.1.4: Y2K CCD digital camera viewfinder UI redesign (Silver Daylight / Obsidian Night-Vision dual themes, live ImDrawList optical viewfinder LCD & zoom ruler, 4-mode hardware dial, film preset slots, Fusion Pixel typography across 10 languages), frame/atlas performance optimizations to reduce stutter, and new CCD pixel icon (100% freeware, no account required).",
+    "AssemblyVersion": "1.1.5.0",
+    "Changelog": "1.1.5：修复插件商店（/xlplugins）在「已安装插件」「更新日志」与「开发插件」中不显示图标的问题（为包内 AlmondZoom.json 补齐 IconUrl，开发构建输出 images/icon.png）。\n\n1.1.5: Fixed missing store icon in Dalamud Plugin Installer (/xlplugins) Installed, Changelog, and Dev Plugin views (added IconUrl to packaged AlmondZoom.json and images/icon.png for dev builds).",
     "Punchline": "复古 CCD 取景器视距与视野控制 · Y2K CCD Camera Zoom & FOV",
     "Description": "AlmondZoom 是一款轻量的 FFXIV 镜头工具，采用千禧年复古 CCD 数码相机取景器双主题界面，支持视距、FOV、俯仰角、相机高度、镜头碰撞、胶片预设与平滑过渡，100% 永久免费无需账号。\n\nA lightweight FFXIV camera utility styled like a Y2K CCD digital camera viewfinder, featuring Silver/Obsidian dual themes, live zoom scale OSD, zoom/FOV/pitch/height/collision controls, film presets, and smooth transitions.\n\n/az to open settings | 输入 /az 打开设置",
     "ApplicableVersion": "any",
@@ -52,11 +52,11 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondZoom.png?v=1.1.4",
-    "LastUpdate": 1798161600,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZoom-v1.1.4/AlmondZoom-1.1.4.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZoom-v1.1.4/AlmondZoom-1.1.4.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZoom-v1.1.4/AlmondZoom-1.1.4.zip"
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondZoom.png?v=1.1.5",
+    "LastUpdate": 1798163823,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZoom-v1.1.5/AlmondZoom-1.1.5.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZoom-v1.1.5/AlmondZoom-1.1.5.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondZoom-v1.1.5/AlmondZoom-1.1.5.zip"
   },
   {
     "Author": "AlmondCookie",

@@ -40,7 +40,7 @@ A lightweight FFXIV camera tool for zoom distance, FOV, camera height, collision
 
 | 版本 / Version | 命令 / Command | 下载 / Download |
 | --- | --- | --- |
-| 1.1.4 | `/az` | [AlmondZoom 1.1.4](https://github.com/hyirax/AlmondPlugins/releases/tag/AlmondZoom-v1.1.4) |
+| 1.1.5 | `/az` | [AlmondZoom 1.1.5](https://github.com/hyirax/AlmondPlugins/releases/tag/AlmondZoom-v1.1.5) |
 
 ### AlmondChatTranslated · 杏仁秒译
 
