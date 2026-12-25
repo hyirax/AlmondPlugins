@@ -3,8 +3,8 @@
     "Author": "AlmondCookie",
     "Name": "AlmondHousing",
     "InternalName": "AlmondHousing",
-    "AssemblyVersion": "1.1.8.0",
-    "Changelog": "1.1.8：接入 EatCookie 统一免费账号验证与云端配置；统一全插件像素与沉浸字体（修复防倒卖口令框、文件弹窗标题栏与混用字体不一致问题）；补齐 EatCookie 账号界面全 10 种语言翻译并新增登录页语言切换。\n\n1.1.8: Integrated EatCookie free account verification & cloud configuration; unified pixel and immersive fonts across all panels and dialogs; added full 10-language translations and a language switcher for the EatCookie verification UI.",
+    "AssemblyVersion": "1.1.9.0",
+    "Changelog": "1.1.9：修复保护打包环境下 EatCookie 账号网络请求序列化异常（改为零反射 Utf8JsonWriter）；包含 1.1.8 全插件像素/沉浸字体统一与 10 语言翻译。\n\n1.1.9: Fixed EatCookie authentication request serialization error in protected builds (switched to reflection-free Utf8JsonWriter); includes all 1.1.8 unified pixel/immersive fonts and 10-language UI translations.",
     "Punchline": "杏仁造境 · FFXIV Housing Atelier /almond",
     "Description": "AlmondHousing · Housing Atelier — a focused FFXIV housing tool for furniture search, layout management, material audit, protected sharing, and advanced placement controls.\n\nAlmondHousing · 杏仁造境，专注 FF14 房屋装修场景，提供家具检索、布局管理、物料盘点、加密分享与高级摆放调节。\n\n/almond to open panel | 输入 /almond 打开面板",
     "ApplicableVersion": "any",
@@ -25,11 +25,11 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondHousing.png?v=1.1.8",
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.8/AlmondHousing-1.1.8.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.8/AlmondHousing-1.1.8.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.8/AlmondHousing-1.1.8.zip",
-    "LastUpdate": 1798187305
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondHousing.png?v=1.1.9",
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.9/AlmondHousing-1.1.9.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.9/AlmondHousing-1.1.9.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.9/AlmondHousing-1.1.9.zip",
+    "LastUpdate": 1798188404
   },
   {
     "Author": "AlmondCookie",
