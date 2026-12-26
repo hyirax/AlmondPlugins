@@ -169,8 +169,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.8.0",
-    "Changelog": "1.1.8：修复 U 宫 51–59 层小图无普通怪时因兜底目标被排除而死等刷怪导致超时的问题，强化岩鳍鱼/阿刻戎掩体采样并补齐冰/火反伤停手保护；同步包含 1.1.7 天宫楼梯防抽搐与超时/败北自动退本重开修复。\n\n1.1.8: Fixed Eureka Orthos 51-59 stall waiting on respawns by unlocking cover-solved timed-pull fallbacks with detailed wall cover and adding lethal spikes reflect hold; includes all 1.1.7 HoH anti-oscillation and timeout/failure auto-exit & restart fixes.",
+    "AssemblyVersion": "1.1.8.1",
+    "Changelog": "1.1.8.1：升级 U 宫 51–59 尤弥尔/61–69 火蛟物理反伤保护（预测时间窗 + 30m 周边扫描 + 自动停普攻与清队列 + 外部循环/看门狗联动，法系不受误停手影响）；加宽妖宫 81–89 层镰刀直线踢击安全区（覆盖偏轴致死点并保留前侧滑步避开扫尾）；修复 U 宫 78 层黑魔应急开怪被内置循环抢占 GCD 窗口并补入「崩溃」兜底；主界面/辅助页新增深宫恢复秘药实时库存与 0 库存红色预警；配套 EatCookie v2 显式确认角色绑定、本机机器码固定与心跳临时错误宽容。\n\n1.1.8.1: Upgraded Eureka Orthos physical counter/reflect guard (Ymir 51-59 / Drake 61-69 predicted window, 30m nearby scan, auto-attack stop & queue cancel, physical-only scoping); widened Pilgrim's Traverse 81-89 Kama kick clearance while retaining front-lateral sidestep; fixed EO 78F BLM emergency pull GCD starvation with Scathe fallback; added prominent 0-stock Deep Dungeon recovery potion UI alerts; paired EatCookie v2 explicit character binding, pinned device fingerprint, and transient server error grace.",
     "Punchline": "深层迷宫全自动攻略与辅助工具（免费） · Deep Dungeon FSD & Assistant /newfolder4",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -189,10 +189,10 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8",
-    "LastUpdate": 1798274802,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8/NewFolder4-1.1.8.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8/NewFolder4-1.1.8.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8/NewFolder4-1.1.8.zip"
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8.1",
+    "LastUpdate": 1798308023,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.1/NewFolder4-1.1.8.1.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.1/NewFolder4-1.1.8.1.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.1/NewFolder4-1.1.8.1.zip"
   }
 ]
