@@ -169,8 +169,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.7.0",
-    "Changelog": "1.1.7：修复天宫楼梯/门洞战斗来回抽搐不打怪的问题，以及超时或败北后（含中文结算页）无法自动退本重开继续的问题。\n\n1.1.7: Fixed Heaven-on-High staircase/doorway movement oscillation without attacking, and fixed automatic duty exit and restart recovery after timeout or failure (including CN result screens).",
+    "AssemblyVersion": "1.1.8.0",
+    "Changelog": "1.1.8：修复 U 宫 51–59 层小图无普通怪时因兜底目标被排除而死等刷怪导致超时的问题，强化岩鳍鱼/阿刻戎掩体采样并补齐冰/火反伤停手保护；同步包含 1.1.7 天宫楼梯防抽搐与超时/败北自动退本重开修复。\n\n1.1.8: Fixed Eureka Orthos 51-59 stall waiting on respawns by unlocking cover-solved timed-pull fallbacks with detailed wall cover and adding lethal spikes reflect hold; includes all 1.1.7 HoH anti-oscillation and timeout/failure auto-exit & restart fixes.",
     "Punchline": "深层迷宫全自动攻略与辅助工具（免费） · Deep Dungeon FSD & Assistant /newfolder4",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -189,10 +189,10 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.7",
-    "LastUpdate": 1798258365,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.7/NewFolder4-1.1.7.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.7/NewFolder4-1.1.7.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.7/NewFolder4-1.1.7.zip"
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8",
+    "LastUpdate": 1798274802,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8/NewFolder4-1.1.8.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8/NewFolder4-1.1.8.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8/NewFolder4-1.1.8.zip"
   }
 ]
