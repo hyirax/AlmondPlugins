@@ -62,7 +62,7 @@ A free FFXIV Deep Dungeon FSD & assistant plugin.
 
 | 版本 / Version | 命令 / Command | 下载 / Download |
 | --- | --- | --- |
-| 1.1.8.2 | `/newfolder4` | [NewFolder4 1.1.8.2](https://github.com/hyirax/AlmondPlugins/releases/tag/NewFolder4-v1.1.8.2) |
+| 1.1.8.3 | `/newfolder4` | [NewFolder4 1.1.8.3](https://github.com/hyirax/AlmondPlugins/releases/tag/NewFolder4-v1.1.8.3) |
 
 ### BossMod Reborn (CN) · 自用简体中文汉化版
 

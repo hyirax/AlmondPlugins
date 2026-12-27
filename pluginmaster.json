@@ -169,8 +169,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.8.2",
-    "Changelog": "1.1.8.2：新增四大深宫「强化达标自动兑换魔器柄（聚魔柄）」闭环——支持自定义触发强化阈值（默认 +99）与每次兑换数量（1–9 个），出本后自动前往入口旁兑换 NPC（死宫/天宫/优宫/朝圣路全支持、多语言 Lumina 识别、逐个核对背包增量），换完自动回入口继续刷强化与顺路挖宝；新增天之御柱深层攻略「第 21 层」新存档起始层入口。\n\n1.1.8.2: Added automatic Aetherpool Grip exchange across all 4 Deep Dungeons (PotD / HoH / EO / PT) with configurable trigger threshold (default +99) and batch count (1-9 grips, verified per-item via inventory delta using client-localized Lumina dialogue) that seamlessly resumes farming and hoard hunting; added Floor 21 new-save starting floor option for Heaven-on-High Deep Progression.",
+    "AssemblyVersion": "1.1.8.3",
+    "Changelog": "1.1.8.3：修复四宫自动删档确认异常及英文客户端弹窗校验问题；修复正统优雷卡 100 层领奖寻路乱跑问题。\n\n1.1.8.3: Fixed auto-delete-save confirmation and English prompt validation across all 4 Deep Dungeons; fixed Eureka Orthos Floor 100 reward pathing.",
     "Punchline": "深层迷宫全自动攻略与辅助工具（免费） · Deep Dungeon FSD & Assistant /newfolder4",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -189,10 +189,10 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8.2",
-    "LastUpdate": 1798360735,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.2/NewFolder4-1.1.8.2.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.2/NewFolder4-1.1.8.2.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.2/NewFolder4-1.1.8.2.zip"
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8.3",
+    "LastUpdate": 1798364885,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.3/NewFolder4-1.1.8.3.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.3/NewFolder4-1.1.8.3.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.3/NewFolder4-1.1.8.3.zip"
   }
 ]
