@@ -3,8 +3,8 @@
     "Author": "AlmondCookie",
     "Name": "AlmondHousing",
     "InternalName": "AlmondHousing",
-    "AssemblyVersion": "1.1.9.0",
-    "Changelog": "1.1.9：修复保护打包环境下 EatCookie 账号网络请求序列化异常（改为零反射 Utf8JsonWriter）；包含 1.1.8 全插件像素/沉浸字体统一与 10 语言翻译。\n\n1.1.9: Fixed EatCookie authentication request serialization error in protected builds (switched to reflection-free Utf8JsonWriter); includes all 1.1.8 unified pixel/immersive fonts and 10-language UI translations.",
+    "AssemblyVersion": "1.1.10.0",
+    "Changelog": "1.1.10：修复 Windows 10 等系统保存/读取加密图纸时提示 ChaCha20Poly1305 不支持的兼容问题（新增纯托管 RFC 8439 实现，与现有 .almond 加密格式 100% 双向兼容）；接入 EatCookie 云端反馈中心迷你窗（支持问题反馈/功能建议/自动诊断日志 GZip 上传/剪贴板截图压缩预览/查看作者回复，状态栏、设置页或 /almond feedback 打开）；恢复标题栏 ALMONDHOUSING.EXE 与版本号徽章的经典 PressStart2P 复古像素字体。\n\n1.1.10: Fixed ChaCha20Poly1305 unsupported error when saving/loading encrypted layouts on Windows 10 (added pure managed RFC 8439 fallback, 100% compatible with existing .almond files); integrated EatCookie Cloud Feedback Center window (bug/suggestion/other, auto GZip diagnostic log, clipboard/file screenshot preview, cloud replies via status bar, Settings, or /almond feedback); restored classic PressStart2P retro pixel font for the title bar and version badge.",
     "Punchline": "杏仁造境 · FFXIV Housing Atelier /almond",
     "Description": "AlmondHousing · Housing Atelier — a focused FFXIV housing tool for furniture search, layout management, material audit, protected sharing, and advanced placement controls.\n\nAlmondHousing · 杏仁造境，专注 FF14 房屋装修场景，提供家具检索、布局管理、物料盘点、加密分享与高级摆放调节。\n\n/almond to open panel | 输入 /almond 打开面板",
     "ApplicableVersion": "any",
@@ -25,11 +25,11 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondHousing.png?v=1.1.9",
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.9/AlmondHousing-1.1.9.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.9/AlmondHousing-1.1.9.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.9/AlmondHousing-1.1.9.zip",
-    "LastUpdate": 1798188404
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/AlmondHousing.png?v=1.1.10",
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.10/AlmondHousing-1.1.10.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.10/AlmondHousing-1.1.10.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/AlmondHousing-v1.1.10/AlmondHousing-1.1.10.zip",
+    "LastUpdate": 1798486113
   },
   {
     "Author": "AlmondCookie",
