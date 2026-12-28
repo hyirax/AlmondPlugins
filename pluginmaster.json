@@ -169,8 +169,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.8.4",
-    "Changelog": "1.1.8.4：优化反馈日志智能提炼与 GZip 压缩上传体积，收紧截图压缩尺寸。\n\n1.1.8.4: Optimized feedback run-log distillation and GZip upload size, and tightened screenshot compression.",
+    "AssemblyVersion": "1.1.8.5",
+    "Changelog": "1.1.8.5：修复四宫自动删档勾选确认框卡死的问题；优化反馈窗口（反馈问题强制附带任务日志，优化开发者回复显示）。\n\n1.1.8.5: Fixed auto-delete-save getting stuck on the confirmation checkbox across all 4 deep dungeons; required run logs for bug feedback and improved reply display.",
     "Punchline": "深层迷宫全自动攻略与辅助工具（免费） · Deep Dungeon FSD & Assistant /newfolder4",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -189,10 +189,10 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8.4",
-    "LastUpdate": 1798367073,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.4/NewFolder4-1.1.8.4.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.4/NewFolder4-1.1.8.4.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.4/NewFolder4-1.1.8.4.zip"
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8.5",
+    "LastUpdate": 1798436641,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.5/NewFolder4-1.1.8.5.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.5/NewFolder4-1.1.8.5.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.5/NewFolder4-1.1.8.5.zip"
   }
 ]
