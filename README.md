@@ -96,9 +96,9 @@ Author: Shikisai-XXII (Co-developed by AlmondCookie). Unified Glamour Dresser & 
 
 | 版本 / Version | 命令 / Command | 下载 / Download |
 | --- | --- | --- |
-| 0.8.2 | `/gshelf` | [GlamourShelf 0.8.2](https://github.com/hyirax/AlmondPlugins/releases/tag/GlamourShelf-v0.8.2) |
+| 0.8.2.6 | `/gshelf` | [GlamourShelf 0.8.2.6](https://github.com/hyirax/AlmondPlugins/releases/tag/GlamourShelf-v0.8.2.6) |
 
-[说明文档](plugins/GlamourShelf/README.md)
+[说明文档](plugins/GlamourShelf/README.md) · [移柜与套装化说明](plugins/GlamourShelf/PACKING_CN.md)
 
 ## 发布说明 / Distribution
 
