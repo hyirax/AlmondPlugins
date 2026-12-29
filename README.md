@@ -1,4 +1,4 @@
-# Almond Plugins · 杏仁插件
+﻿# Almond Plugins · 杏仁插件
 
 AlmondCookie 的 FFXIV Dalamud 插件发布目录。一个订阅链接集中提供当前与后续插件的安装和更新。
 
@@ -96,7 +96,7 @@ Author: Shikisai-XXII (Co-developed by AlmondCookie). Unified Glamour Dresser & 
 
 | 版本 / Version | 命令 / Command | 下载 / Download |
 | --- | --- | --- |
-| 0.8.2.6 | `/gshelf` | [GlamourShelf 0.8.2.6](https://github.com/hyirax/AlmondPlugins/releases/tag/GlamourShelf-v0.8.2.6) |
+| 0.8.2.7 | `/gshelf` | [GlamourShelf 0.8.2.7](https://github.com/hyirax/AlmondPlugins/releases/tag/GlamourShelf-v0.8.2.7) |
 
 [说明文档](plugins/GlamourShelf/README.md) · [移柜与套装化说明](plugins/GlamourShelf/PACKING_CN.md)
 
