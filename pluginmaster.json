@@ -169,8 +169,8 @@
     "Author": "AlmondCookie",
     "Name": "NewFolder4",
     "InternalName": "NewFolder4",
-    "AssemblyVersion": "1.1.8.8",
-    "Changelog": "1.1.8.8：修复走过墙角触发 terrain-reentry 回正路线后原地死锁发呆不动的问题；修复走过走廊时排除怪兜底计时被清零与走廊排除怪无法选中的问题。\n\n1.1.8.8: Fixed an infinite terrain-reentry navigation deadlock causing the character to freeze in place; fixed excluded-mob fallback timer resets across corridors and allowed selecting corridor excluded mobs.",
+    "AssemblyVersion": "1.1.8.9",
+    "Changelog": "1.1.8.9：修复了几个 bug，并顺手又啃了俩烤鸡腿 🍗🍗（顺便还喝了口冰阔落）",
     "Punchline": "深层迷宫全自动攻略与辅助工具（免费） · Deep Dungeon FSD & Assistant /newfolder4",
     "Description": "基于 NewFolder3 的分支开发版，完全免费使用，功能与原版大致相同。\n谨向 NewFolder3 原作者（transparent-duck / John Smith）致敬与感谢。\n\nA free fork of NewFolder3 with largely the same features.\nFull respect and credit to the original author of NewFolder3 (transparent-duck / John Smith).\n\n/newfolder4 打开界面 | /newfolder4 to open",
     "ApplicableVersion": "any",
@@ -189,11 +189,11 @@
       "Utility"
     ],
     "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8.8",
-    "LastUpdate": 1798479979,
-    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.8/NewFolder4-1.1.8.8.zip",
-    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.8/NewFolder4-1.1.8.8.zip",
-    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.8/NewFolder4-1.1.8.8.zip"
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/NewFolder4.png?v=1.1.8.9",
+    "LastUpdate": 1798538555,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.9/NewFolder4-1.1.8.9.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.9/NewFolder4-1.1.8.9.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.9/NewFolder4-1.1.8.9.zip"
   },
   {
     "Author": "Shikisai-XXII (AlmondCookie 协助开发)",
