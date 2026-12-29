@@ -194,5 +194,34 @@
     "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.8/NewFolder4-1.1.8.8.zip",
     "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.8/NewFolder4-1.1.8.8.zip",
     "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/NewFolder4-v1.1.8.8/NewFolder4-1.1.8.8.zip"
+  },
+  {
+    "Author": "Shikisai-XXII (AlmondCookie 协助开发)",
+    "Name": "更好的幻化管理",
+    "InternalName": "GlamourShelf",
+    "AssemblyVersion": "0.8.2.0",
+    "Changelog": "0.8.2：全新 Crystal Liquid Aqua 高透水玻璃界面与左侧导航布局；新增多区服五语种支持、跨区铭牌 AOB 特征码、投影台省格体检、离线缓存与自动备份；更换新图标。\n\n0.8.2: New Crystal Liquid Aqua glass UI & left-rail layout; added multi-region 5-language support, cross-region portrait AOB signatures, Dresser Space Audit, offline cache, auto-backups, and new icon.",
+    "Punchline": "衣橱检索、搭配管理、省格体检与跨区铭牌换装 · Glamour Wardrobe, Outfits & Plate Tools",
+    "Description": "合并检索投影台与收藏柜装备（支持拼音与模糊搜索、投影台省格体检、离线持有缓存），支持保存、分类、自动备份与分享本地幻化搭配；可记录玩家穿搭、导入石之家方案，并支持跨区服冒险者铭牌换装预览、A/B 对照与逐帧定格。支持国服 / 国际服 / 台服 / 韩服与五种界面语言。输入 /gshelf 打开。\n\n作者：Shikisai-XXII（AlmondCookie 协助开发）\n\n---\n\nUnified Glamour Dresser & Armoire browser with fuzzy search, space-saver audit, offline ownership cache, local outfit templates & sharing, player inspect memory, Stonehouse import, and cross-region Adventurer Plate preview / A-B compare / frame stepping. Supports CN/Global/TW/KR clients in 5 UI languages. Type /gshelf to open.\n\nAuthor: Shikisai-XXII (Co-developed by AlmondCookie)",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/hyirax/AlmondPlugins",
+    "Tags": [
+      "glamour",
+      "wardrobe",
+      "portrait",
+      "utility"
+    ],
+    "CategoryTags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 1,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "IconUrl": "https://raw.githubusercontent.com/hyirax/AlmondPlugins/main/icons/GlamourShelf.png?v=0.8.2",
+    "LastUpdate": 1798529873,
+    "DownloadLinkInstall": "https://github.com/hyirax/AlmondPlugins/releases/download/GlamourShelf-v0.8.2/GlamourShelf-0.8.2.zip",
+    "DownloadLinkTesting": "https://github.com/hyirax/AlmondPlugins/releases/download/GlamourShelf-v0.8.2/GlamourShelf-0.8.2.zip",
+    "DownloadLinkUpdate": "https://github.com/hyirax/AlmondPlugins/releases/download/GlamourShelf-v0.8.2/GlamourShelf-0.8.2.zip"
   }
 ]

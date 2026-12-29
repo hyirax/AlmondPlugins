@@ -88,6 +88,18 @@ Personal Simplified Chinese (`zh-CN`) localization build based on upstream `FFXI
 
 [说明文档](plugins/RotationSolver/README.md) · [GPL-3.0 COPYING](plugins/RotationSolver/COPYING) · [LGPL-3.0 COPYING.LESSER](plugins/RotationSolver/COPYING.LESSER)
 
+### 更好的幻化管理 · GlamourShelf
+
+作者：Shikisai-XXII（AlmondCookie 协助开发）。合并检索投影台与收藏柜装备，支持拼音与模糊搜索、投影台省格体检、本地幻化搭配与分享、玩家穿搭记录、石之家导入以及跨区服冒险者铭牌换装预览与逐帧定格，支持五种界面语言。
+
+Author: Shikisai-XXII (Co-developed by AlmondCookie). Unified Glamour Dresser & Armoire browser with fuzzy search, Dresser Space Audit, local outfit templates & sharing, player inspect memory, Stonehouse import, and cross-region Adventurer Plate preview / A-B compare / frame stepping in 5 UI languages.
+
+| 版本 / Version | 命令 / Command | 下载 / Download |
+| --- | --- | --- |
+| 0.8.2 | `/gshelf` | [GlamourShelf 0.8.2](https://github.com/hyirax/AlmondPlugins/releases/tag/GlamourShelf-v0.8.2) |
+
+[说明文档](plugins/GlamourShelf/README.md)
+
 ## 发布说明 / Distribution
 
 本仓库只公开插件目录、说明、图标与编译后的发布包，不包含插件源码。插件本体免费，禁止转售或设置付费下载。
